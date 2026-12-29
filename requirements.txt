@@ -10,8 +10,4 @@ mlxtend==0.25.0
 joblib==1.5.3
 jupyter
 
-# Для NLP-проекта (классификация токсичных комментариев)
-torch
-transformers
-nltk
-wordcloud
+# Опционально: requirements-nlp.txt (токсичные комментарии), requirements-cv.txt (возраст по фото)
