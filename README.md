@@ -41,7 +41,7 @@ jupyter lab
 
 CSV loading lives in [`portfolio_data.py`](portfolio_data.py) (`load_dataset`): local `datasets/` next to the module, otherwise the `code.s3.yandex.net` mirror.
 
-Each notebook runs top to bottom. Heavy stages: BERT embeddings (CPU, subsample) and hyperparameter search in the car-price and steel projects.
+The tabular and NLP notebooks can be re-run top to bottom when the datasets and listed dependencies are available. The photo-age notebook is a saved training result: the image dataset is not publicly available, so a full re-run is not possible. Heavy stages: BERT embeddings (CPU, subsample) and hyperparameter search in the car-price and steel projects.
 
 ---
 
@@ -86,4 +86,4 @@ jupyter lab
 
 Загрузка CSV вынесена в [`portfolio_data.py`](portfolio_data.py) (`load_dataset`): локальная папка `datasets/` рядом с модулем, иначе зеркало `code.s3.yandex.net`.
 
-Каждый ноутбук выполняется сверху вниз. Тяжёлые этапы: BERT-эмбеддинги (CPU, подвыборка) и перебор гиперпараметров в проектах про автомобили и сталь.
+Табличные и NLP-ноутбуки можно выполнить сверху вниз при наличии данных и указанных зависимостей. Ноутбук возраста по фото — сохранённый результат обучения: датасет фотографий недоступен, полный перезапуск невозможен. Тяжёлые этапы: BERT-эмбеддинги (CPU, подвыборка) и перебор гиперпараметров в проектах про автомобили и сталь.
